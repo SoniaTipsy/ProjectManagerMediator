@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36127.28 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProjectManagerMediator", "ProjectManagerMediator\ProjectManagerMediator.csproj", "{AE1AF375-580B-4CF4-B43E-1910EF8DCB1C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AE1AF375-580B-4CF4-B43E-1910EF8DCB1C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AE1AF375-580B-4CF4-B43E-1910EF8DCB1C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AE1AF375-580B-4CF4-B43E-1910EF8DCB1C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AE1AF375-580B-4CF4-B43E-1910EF8DCB1C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {791BE481-C307-471B-AC18-A16466B34D45}
+	EndGlobalSection
+EndGlobal
